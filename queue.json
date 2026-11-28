@@ -10,6 +10,26 @@
    "track": "Mantra",
    "status": "ready",
    "asset": "2026-11-28_houseof_daily_02.mp4"
+  },
+  {
+   "key": "2026-11-30_houseof_daily#01",
+   "n": 1,
+   "jarvis_id": "hb-2026-11-30_daily-01",
+   "due_at": "2026-11-30T20:00:00+02:00",
+   "caption": "worth it\n🎵 Zack Griffin - Feel It | NCS (NoCopyrightSounds)\n#rave #techno #housemusic #festival #ravememes",
+   "track": "NCS Feel It",
+   "status": "ready",
+   "asset": "2026-11-30_houseof_daily_01.mp4"
+  },
+  {
+   "key": "2026-11-30_houseof_daily#02",
+   "n": 2,
+   "jarvis_id": "hb-2026-11-30_daily-02",
+   "due_at": "2026-12-01T20:00:00+02:00",
+   "caption": "now you know\n#rave #techno #housemusic #festival #lasershow",
+   "track": "Mantra",
+   "status": "ready",
+   "asset": "2026-11-30_houseof_daily_02.mp4"
   }
  ]
 }
