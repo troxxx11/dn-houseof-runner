@@ -1,15 +1,4 @@
 {
  "paused": false,
- "slots": [
-  {
-   "key": "2026-12-02_houseof_daily#02",
-   "n": 2,
-   "jarvis_id": "hb-2026-12-02_daily-02",
-   "due_at": "2026-12-03T20:00:00+02:00",
-   "caption": "wait for it\n🎵 The Same Persons - Versace | NCS (NoCopyrightSounds)\n#rave #techno #housemusic #slowmotion #ravememes",
-   "track": "NCS Versace",
-   "status": "ready",
-   "asset": "2026-12-02_houseof_daily_02.mp4"
-  }
- ]
+ "slots": []
 }
