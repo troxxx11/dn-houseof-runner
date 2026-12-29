@@ -2,16 +2,6 @@
  "paused": false,
  "slots": [
   {
-   "key": "fastlane_houseof#01",
-   "n": 1,
-   "jarvis_id": "hb-fastlane-01",
-   "due_at": "2026-12-29T21:00:00+02:00",
-   "caption": "be honest\n#techhouse #housemusic #techno #beatport #aimusic",
-   "track": "Mantra",
-   "status": "ready",
-   "asset": "fastlane_houseof_01.mp4"
-  },
-  {
    "key": "2026-12-30_houseof_daily#01",
    "n": 1,
    "jarvis_id": "hb-2026-12-30_daily-01",
