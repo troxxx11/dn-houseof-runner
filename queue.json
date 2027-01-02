@@ -2,26 +2,6 @@
  "paused": false,
  "slots": [
   {
-   "key": "2026-12-30_houseof_daily#02",
-   "n": 2,
-   "jarvis_id": "hb-2026-12-30_daily-02",
-   "due_at": "2026-12-31T20:00:00+02:00",
-   "caption": "happy new kick\n🎵 The Same Persons - Versace | NCS (NoCopyrightSounds)\n#rave #techno #housemusic #newyearseve #ravememes",
-   "track": "NCS Versace",
-   "status": "ready",
-   "asset": "2026-12-30_houseof_daily_02.mp4"
-  },
-  {
-   "key": "2027-01-01_houseof_daily#01",
-   "n": 1,
-   "jarvis_id": "hb-2027-01-01_daily-01",
-   "due_at": "2027-01-01T20:00:00+02:00",
-   "caption": "day 1\n🎵 Zack Griffin - Feel It | NCS (NoCopyrightSounds)\n#rave #techno #housemusic #gymmotivation #ravememes",
-   "track": "NCS Feel It",
-   "status": "ready",
-   "asset": "2027-01-01_houseof_daily_01.mp4"
-  },
-  {
    "key": "2027-01-01_houseof_daily#02",
    "n": 2,
    "jarvis_id": "hb-2027-01-01_daily-02",
