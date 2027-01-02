@@ -10,6 +10,16 @@
    "track": "Mantra",
    "status": "ready",
    "asset": "2027-01-01_houseof_daily_02.mp4"
+  },
+  {
+   "key": "2027-01-03_houseof_daily#01",
+   "n": 1,
+   "jarvis_id": "hb-2027-01-03_daily-01",
+   "due_at": "2027-01-03T20:00:00+02:00",
+   "caption": "congrats bro\n🎵 Zack Griffin - Feel It | NCS (NoCopyrightSounds)\n#rave #techno #housemusic #wedding #ravememes",
+   "track": "NCS Feel It",
+   "status": "ready",
+   "asset": "2027-01-03_houseof_daily_01.mp4"
   }
  ]
 }
